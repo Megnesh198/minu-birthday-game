@@ -330,7 +330,7 @@ function updateWorldTheme() {
             ground.material.color.setHex(0x0a0a1f);
             path.material.color.setHex(0x151538);
             dirLight.color.setHex(0x00f5d4);
-            zoneDisplay.innerText = "🌃 Night Town";
+            zoneDisplay.innerText = "🎂 Minu's Birthday Night";
         }
     } else if (score < 250) {
         if (currentZone !== 'desert') {
@@ -339,7 +339,7 @@ function updateWorldTheme() {
             ground.material.color.setHex(0xd4a373);
             path.material.color.setHex(0xfaedcd);
             dirLight.color.setHex(0xffb703);
-            zoneDisplay.innerText = "🏜️ Golden Sand Desert";
+            zoneDisplay.innerText = "💖 Golden Birthday Sand";
         }
     } else if (score < 400) {
         if (currentZone !== 'hills') {
@@ -348,7 +348,7 @@ function updateWorldTheme() {
             ground.material.color.setHex(0x52b788);
             path.material.color.setHex(0x2d6a4f);
             dirLight.color.setHex(0xffffff);
-            zoneDisplay.innerText = "⛰️ Green Hills";
+            zoneDisplay.innerText = "✨ Eternal Love Sunset";
         }
     } else {
         if (currentZone !== 'sunset') {
@@ -410,16 +410,16 @@ function checkMilestones() {
     const text = document.getElementById('milestone-text');
 
     if (score === 100) {
-        title.innerText = "❤️ Desert Zone Unlocked ❤️";
-        text.innerText = "Minu, you are the light of my life!";
+        title.innerText = "🎂 Happy Birthday Minu! 🎂";
+        text.innerText = "You are the sweetest part of my life!";
         showPopup(popup);
     } else if (score === 250) {
-        title.innerText = "✨ Green Hills Unlocked ✨";
-        text.innerText = "Happy Birthday to my gorgeous wife!";
+        title.innerText = "💖 Gorgeous Minu! 💖";
+        text.innerText = "May your birthday be filled with endless smiles!";
         showPopup(popup);
     } else if (score === 400) {
-        title.innerText = "🌅 Sunset World Legend 🌅";
-        text.innerText = "4 years of long distance and endless love!";
+        title.innerText = "🌟 Happy Birthday My Love! 🌟";
+        text.innerText = "4 years of long distance and my heart beats only for you!";
         showPopup(popup);
     }
 }
