@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Minu's World Tour Adventure ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <!-- LOBBY DASHBOARD -->
+    <div id="start-dashboard">
+        <div class="dashboard-card">
+            <div class="badge-top">🌍 MINU'S INFINITE WORLD ADVENTURE 🌍</div>
+            <h1>Minu's World Tour ❤️</h1>
+            <p class="subtitle">Kabhi Din, Kabhi Raat, Kabhi Town toh Kabhi Hills! Endless changing landscapes.</p>
+            
+            <div class="photo-uploader">
+                <label for="face-upload" class="upload-btn">
+                    📸 Upload Minu's Photo (100% Real Match)
+                </label>
+                <input type="file" id="face-upload" accept="image/*" style="display: none;" onchange="handleFaceUpload(event)">
+                <button class="reset-face-btn" onclick="resetToDefaultFace()" title="Reset">🔄</button>
+            </div>
+
+            <div class="customizer">
+                <span>Outfit Style:</span>
+                <div class="color-options">
+                    <button class="color-btn active" style="background: #fdf8e1; border-color: #1b4332;" onclick="changeOutfit('saree', 0xfdf8e1, 0x1b4332, this)" title="Traditional Cream Saree"></button>
+                    <button class="color-btn" style="background: #ff758f; border-color: #590d22;" onclick="changeOutfit('western', 0xff758f, 0xff0a54, this)" title="Royal Pink Western Dress"></button>
+                    <button class="color-btn" style="background: #d90429; border-color: #ffd166;" onclick="changeOutfit('lehenga', 0xd90429, 0xffd166, this)" title="Bridal Red Lehenga"></button>
+                </div>
+            </div>
+
+            <div id="device-guide" class="device-guide">
+                Loading controls...
+            </div>
+
+            <button id="start-game-btn" onclick="startGame()">Start World Tour 🚀🌍</button>
+        </div>
+    </div>
+
+    <!-- IN-GAME HUD -->
+    <div id="hud" style="display: none;">
+        <div class="hud-row">
+            <div class="badge score-badge">Score: <span id="score-val">0</span> ❤️</div>
+            <div class="badge zone-badge" id="zone-display">🌃 Night Town</div>
+            <div class="badge highscore-badge">Best: <span id="highscore-val">0</span> 🏆</div>
+            <button class="home-btn" onclick="openLobby()">🌍 Lobby</button>
+        </div>
+        <div id="mission-text">Cakes & Balloons se bacho, Worlds badalte rahenge! ✨</div>
+    </div>
+
+    <div id="control-hint" style="display: none;"></div>
+
+    <!-- ROMANTIC MILESTONE POPUP -->
+    <div id="milestone-popup">
+        <h2 id="milestone-title">💖 World Tour Message 💖</h2>
+        <p id="milestone-text">You are my whole world Minu!</p>
+    </div>
+
+    <!-- GAME OVER / RESTART MODAL -->
+    <div id="birthday-modal">
+        <div class="modal-content">
+            <h1 id="modal-title">Happy Birthday Minu! ❤️</h1>
+            <p id="love-letter">Ouch touch ho gaya! Par Minu ke liye game kabhi khatam nahi hota, phir se daudte hain!</p>
+            <button id="modal-btn" onclick="restartEndlessRun()">Run Again 🔄</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

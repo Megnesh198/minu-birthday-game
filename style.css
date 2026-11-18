@@ -1,0 +1,298 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #05050a;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+}
+
+#start-dashboard {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 16px;
+    background: linear-gradient(to top, rgba(5, 5, 10, 0.96) 30%, rgba(5, 5, 10, 0.1) 75%);
+    z-index: 50;
+}
+
+.dashboard-card {
+    background: rgba(255, 240, 243, 0.96);
+    border: 3px solid #ff4d6d;
+    border-radius: 20px;
+    padding: 18px 22px;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 0 35px rgba(255, 77, 109, 0.5);
+    backdrop-filter: blur(12px);
+}
+
+.badge-top {
+    display: inline-block;
+    background: #ffd166;
+    color: #590d22;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 4px;
+}
+
+.dashboard-card h1 {
+    margin: 2px 0;
+    color: #c9184a;
+    font-size: 24px;
+}
+
+.subtitle {
+    color: #590d22;
+    font-size: 13px;
+    margin: 4px 0 10px;
+    line-height: 1.4;
+}
+
+.photo-uploader {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.upload-btn {
+    background: linear-gradient(135deg, #1b4332, #2d6a4f);
+    color: #fff;
+    padding: 9px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(27, 67, 50, 0.35);
+    flex: 1;
+}
+
+.reset-face-btn {
+    background: #ffe5ec;
+    border: 2px solid #ff4d6d;
+    border-radius: 12px;
+    padding: 7px 11px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.customizer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: #ffe5ec;
+    padding: 7px 12px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #590d22;
+}
+
+.color-options {
+    display: flex;
+    gap: 8px;
+}
+
+.color-btn {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 3px solid transparent;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.color-btn.active {
+    transform: scale(1.2);
+    border-color: #c9184a !important;
+}
+
+.device-guide {
+    font-size: 12px;
+    color: #1b4332;
+    background: #d8f3dc;
+    padding: 6px 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+#start-game-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #ff0a54, #ff4d6d);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 14px;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(255, 10, 84, 0.6);
+}
+
+#hud {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    right: 16px;
+    color: #fff;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.hud-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.badge {
+    padding: 8px 14px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    box-shadow: 0 0 15px rgba(255, 77, 109, 0.3);
+    border: 1px solid rgba(255, 77, 109, 0.5);
+}
+
+.score-badge {
+    background: rgba(255, 10, 84, 0.85);
+    color: #fff;
+}
+
+.zone-badge {
+    background: rgba(114, 9, 183, 0.85);
+    color: #00f5d4;
+}
+
+.highscore-badge {
+    background: rgba(201, 24, 74, 0.85);
+    color: #ffd166;
+}
+
+.home-btn {
+    pointer-events: auto;
+    margin-left: auto;
+    background: rgba(255, 77, 109, 0.3);
+    border: 1.5px solid #ff4d6d;
+    color: #fff;
+    padding: 7px 12px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#mission-text {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #ffd166;
+    background: rgba(15, 14, 23, 0.85);
+    padding: 6px 12px;
+    border-radius: 8px;
+    display: inline-block;
+    border: 1px solid rgba(255, 77, 109, 0.4);
+}
+
+#control-hint {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    color: #ffd166;
+    font-size: 14px;
+    font-weight: bold;
+    pointer-events: none;
+    text-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
+}
+
+#milestone-popup {
+    display: none;
+    position: fixed;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 240, 243, 0.95);
+    border: 3px solid #ff4d6d;
+    padding: 15px 25px;
+    border-radius: 16px;
+    text-align: center;
+    z-index: 150;
+    box-shadow: 0 0 30px rgba(255, 77, 109, 0.7);
+    animation: popBounce 0.4s ease;
+}
+
+#milestone-popup h2 {
+    margin: 0 0 5px;
+    color: #c9184a;
+    font-size: 18px;
+}
+
+#milestone-popup p {
+    margin: 0;
+    color: #590d22;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+@keyframes popBounce {
+    0% { transform: translate(-50%, -50%) scale(0.5); opacity: 0; }
+    100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+}
+
+#birthday-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 5, 10, 0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    padding: 15px;
+}
+
+.modal-content {
+    background: #fff0f3;
+    border: 3px solid #ff4d6d;
+    border-radius: 20px;
+    padding: 28px;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(255, 77, 109, 0.6);
+}
+
+.modal-content h1 {
+    color: #c9184a;
+    margin-top: 0;
+    font-size: 24px;
+}
+
+.modal-content p {
+    color: #590d22;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.modal-content button {
+    background: linear-gradient(135deg, #ff0a54, #ff4d6d);
+    color: white;
+    border: none;
+    padding: 12px 26px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 12px;
+}
