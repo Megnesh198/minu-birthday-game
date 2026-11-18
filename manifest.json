@@ -1,0 +1,15 @@
+{
+  "name": "Minu's Birthday Run ❤️",
+  "short_name": "Minu's Run",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#05050a",
+  "theme_color": "#ff4d6d",
+  "icons": [
+    {
+      "src": "wife.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

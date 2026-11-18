@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
     <title>Happy Birthday Minu! - Special Love Edition ❤️🎂❤️</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ff4d6d">
     <!-- Three.js CDN -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 </head>
@@ -69,6 +71,17 @@
             <button id="modal-btn" onclick="restartEndlessRun()">Run Again for Minu 🔄</button>
         </div>
     </div>
+
+
+    <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js')
+        .then((reg) => console.log('Service Worker registered!'))
+        .catch((err) => console.log('Service Worker error: ', err));
+    });
+  }
+</script>
 
     <script src="script.js"></script>
 </body>
